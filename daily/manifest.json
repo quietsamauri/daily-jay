@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-16",
+    "src": "2026-12-16-2.jpg",
+    "prompt": "candid portrait at a sunny sidewalk cafe in Paris, 35mm film look, natural daylight, photorealistic",
+    "ref": "Jay3.jpg",
+    "source": "fallback-asset"
+  },
+  {
+    "date": "2026-12-16",
     "src": "2026-12-16-1.jpg",
     "prompt": "candid portrait at a sunny sidewalk cafe in Paris, 35mm film look, natural daylight, photorealistic",
     "ref": "Jay3.jpg",
